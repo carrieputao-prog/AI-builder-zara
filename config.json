@@ -1,0 +1,12 @@
+{
+  "platform": "other",
+  "language": "bilingual",
+  "timezone": "Asia/Shanghai",
+  "frequency": "daily",
+  "deliveryTime": "08:00",
+  "delivery": {
+    "method": "dingtalk",
+    "webhookUrl": ""
+  },
+  "onboardingComplete": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ai-digest-runner",
+  "type": "module",
+  "scripts": {
+    "digest": "node prepare-digest.js 2>/dev/null | node deliver.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  }
+}
